@@ -1,9 +1,9 @@
 cask "raum" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.23"
-  sha256 arm:   "ece0f8dbe613d73f1e267f2451597f1c086988b959baa068742410e039ee324a",
-         intel: "1237f99d80ca8bf4e98246f70b40d5789279a92ae52d1c8047438878f9586110"
+  version "0.2.0"
+  sha256 arm:   "1ad6414dfe2b06580affbf64c7a7ef4c76b0c939207c1802e875ec6525d8638d",
+         intel: "b99e632d50a4d3146fd793d3a10559b770639b10ccca2fb1612a25afb3f8a705"
 
   url "https://github.com/andremonaco/raum/releases/download/v#{version}/raum_#{version}_#{arch}.dmg"
   name "raum"
@@ -15,7 +15,9 @@ cask "raum" do
     strategy :github_latest
   end
 
-  depends_on macos: :big_sur
+  # The app needs macOS 26 (bundle.macOS.minimumSystemVersion in
+  # src-tauri/tauri.conf.json); a bare symbol means "this release or newer".
+  depends_on macos: :tahoe
   depends_on formula: "tmux"
 
   app "raum.app"
