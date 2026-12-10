@@ -1,9 +1,9 @@
 cask "raum" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.2.0"
-  sha256 arm:   "1ad6414dfe2b06580affbf64c7a7ef4c76b0c939207c1802e875ec6525d8638d",
-         intel: "b99e632d50a4d3146fd793d3a10559b770639b10ccca2fb1612a25afb3f8a705"
+  version "0.2.1"
+  sha256 arm:   "9e3747b4c3a6a15d9c4f8e3ba9200c861983275239741745c8b86e02ffe9a714",
+         intel: "43c0a0d97e95ff51294a27a1bbbf6536b9967ca706adc4d4c9e5a6e92177ae33"
 
   url "https://github.com/andremonaco/raum/releases/download/v#{version}/raum_#{version}_#{arch}.dmg"
   name "raum"
